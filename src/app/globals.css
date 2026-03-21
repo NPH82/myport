@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #3d2e1f;
+  --background: #faf7f2;
+}
+
+.dark {
+  --foreground: #e8ddd0;
+  --background: #1c1410;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Focus indicator for WCAG 2.1 AA keyboard navigation */
+*:focus-visible {
+  outline: 2px solid #b45309;
+  outline-offset: 2px;
+}
