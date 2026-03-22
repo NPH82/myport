@@ -68,7 +68,7 @@ export default function ContactPage() {
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/in/nicolas-hoey"
+                  href="https://www.linkedin.com/in/nicolas-hoey-a103a0154/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-[#5c4a38] dark:text-[#c4b39e] transition-colors hover:text-amber-700 dark:hover:text-amber-400"
